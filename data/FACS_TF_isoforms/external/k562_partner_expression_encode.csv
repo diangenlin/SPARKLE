@@ -1,0 +1,11 @@
+gene,group,role,k562_tpm_rep1,k562_tpm_rep2,k562_tpm_mean
+NFYC,NF-Y,tf,27.00,24.12,25.56
+NFYB,NF-Y,partner,8.75,7.97,8.36
+NFYA,NF-Y,partner_alt,10.98,12.25,11.62
+MEIS2,MEIS-PBX,tf,15.48,15.62,15.55
+PBX2,MEIS-PBX,partner,56.77,47.28,52.03
+PKNOX1,MEIS-PBX,partner_alt,5.28,6.68,5.98
+PBX4,MEIS-PBX,partner_alt,0.90,0.96,0.93
+PBX3,MEIS-PBX,partner_alt,0.81,1.39,1.10
+PBX1,MEIS-PBX,partner_alt,0.28,0.24,0.26
+PKNOX2,MEIS-PBX,partner_alt,0.05,0.03,0.04

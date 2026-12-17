@@ -1,0 +1,10 @@
+cluster	cluster_label	name	color	n_orfs
+1	CL-1	Strong nucleoplasmic	#d8443c	45
+2	CL-2	Nucleoplasmic	#633372	379
+3	CL-3	Nuclear foci	#fe9b00	37
+4	CL-4	Nucleoplasmic, textured cytoplasmic	#92c051	155
+5	CL-5	Moderately nucleoplasmic	#f4c40f	271
+6	CL-6	Nucleo-cytoplasmic	#2b9b81	228
+7	CL-7	Weakly nuclear	#e6a2a6	302
+8	CL-8	Cytoplasmic	#9f5691	177
+9	CL-9	Pan-cellular	#1f6e9c	199

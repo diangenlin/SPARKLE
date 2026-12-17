@@ -1,0 +1,46 @@
+{
+  "description": "Per-isoform amino-acid composition in 5 protein regions + steady-state PSI; input to the Figure S10 region x amino-acid panel.",
+  "library": "TF ORF library, 2,955 ORFs",
+  "n_isoforms": 2301,
+  "cohort": "ORFs with steady-state PSI (both t0 replicates present)",
+  "inputs": {
+    "TF_isoform_PSI_kinetics.csv": {
+      "role": "steady-state PSI",
+      "sha256_16": "be89446ed757ad99"
+    },
+    "TF_isoform_master_table.csv": {
+      "role": "gene, TFORF_ID, protein_sequence",
+      "sha256_16": "81281aa0de0d1af2"
+    }
+  },
+  "method": {
+    "composition": "per-amino-acid fraction within each region, from master protein_sequence",
+    "disorder": "metapredict per-residue disorder; IDR = residues with disorder >= 0.5, structured = complement",
+    "regions": [
+      "full",
+      "N50",
+      "C50",
+      "IDR",
+      "structured"
+    ],
+    "t0_PSI": "mean(t0_R1, t0_R2), both replicates required"
+  },
+  "params": {
+    "idr_threshold": 0.5,
+    "WIN": 50,
+    "MIN_REGION": 20
+  },
+  "filters": {
+    "not_in_cohort": 654,
+    "no_sequence": 0,
+    "nonstandard_aa": 0,
+    "prot_lt5": 0
+  },
+  "versions": {
+    "metapredict": "3.1.1",
+    "python": "3.11.18",
+    "numpy": "2.0.2",
+    "pandas": "2.3.0",
+    "scipy": "1.17.1"
+  }
+}

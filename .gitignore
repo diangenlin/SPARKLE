@@ -1,0 +1,64 @@
+# ---------------------------------------------------------------
+# SPARKLE .gitignore
+# Raw images and large tables are deposited elsewhere (see README).
+# ---------------------------------------------------------------
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+
+# --- R / RStudio ---
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# --- Snakemake / Brieflow run outputs ---
+.snakemake/
+brieflow_output/
+logs/
+*.log
+benchmarks/
+
+# --- Microscopy images and large binary data (never commit) ---
+*.nd2
+*.tif
+*.tiff
+*.czi
+*.ome.zarr/
+*.zarr/
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.parquet
+
+# --- Reference downloads that Brieflow fetches itself ---
+uniprot_data.tsv
+
+# --- Editors and OS ---
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# --- Claude Code local settings ---
+.claude/settings.local.json

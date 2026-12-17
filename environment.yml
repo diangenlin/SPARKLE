@@ -1,0 +1,36 @@
+# Conda environment for SPARKLE.
+# Versions are those used for the published analysis.
+# Create with:  conda env create -f environment.yml
+name: sparkle
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pip
+  - mageck=0.5.9.5
+  - pip:
+      # Brieflow v1.4.13, exact commit used in this study (unmodified)
+      - "brieflow @ git+https://github.com/diangenlin/brieflow.git@2e41c7fb15351873d2b82d9c4ffa84da4444b058"
+      - snakemake==8.30.0
+      - numpy==2.0.2
+      - pandas==2.3.0
+      - pyarrow==24.0.0
+      - scipy==1.17.1
+      - scikit-image==0.24.0
+      - scikit-learn==1.8.0
+      - statsmodels==0.14.4
+      - cellpose==3.1.0
+      - nd2==0.10.3
+      - tifffile==2025.6.11
+      - phate==1.0.11
+      - igraph==0.11.9
+      - leidenalg==0.10.2
+      - biopython==1.87
+      - peptides==0.5.0
+      - adjustText==1.4.0
+      - goatools==1.6.9
+      - metapredict==3.1.1
+      - matplotlib==3.10.3
+      - seaborn==0.13.2
+      - openpyxl

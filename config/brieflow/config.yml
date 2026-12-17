@@ -1,0 +1,154 @@
+# Brieflow configuration (v1.4.13, commit 2e41c7f) -- representative setup for one plate of the
+# optical pooled screen. Every module (preprocess, sbs, phenotype, merge, aggregate) reads this one
+# file; the scripts in data_processing_scripts/OPS_TF_isoforms/ run the modules one at a time.
+#
+# Run from a work folder that contains this folder as ./config/ and the sample manifests written by
+# build_manifests.py. Paths below are relative to that work folder.
+#
+# Plate-specific values: the four plates used identical settings except the number of SBS cycles.
+# This file is set up for 13 cycles; 01_preprocess.sh sets the three lines marked [12 cycles] from
+# the number of cycles in the SBS manifest.
+
+all:
+  root_fp: brieflow_output/
+
+preprocess:
+  # In situ sequencing (SBS): 10x widefield, one ND2 file per tile per cycle (DAPI, G, T, A, C)
+  sbs_data_format: nd2
+  sbs_data_organization: tile
+  sbs_n_z_planes: null
+  sbs_channel_order: null
+  sbs_channel_order_flip: false        # ND2 channels are already in the order DAPI, G, T, A, C
+  sbs_combo_fp: config/sbs_combo.tsv
+  sbs_samples_fp: config/sbs_samples.tsv
+  # Phenotype: 20x widefield, one ND2 file per tile per channel, 3 z-planes (max projection)
+  phenotype_data_format: nd2
+  phenotype_data_organization: tile
+  phenotype_n_z_planes: null
+  phenotype_channel_order: [PacBlue, AF555, AF647, mNeonGreen, AF750]
+  phenotype_channel_order_flip: false
+  phenotype_round_order: null
+  phenotype_combo_fp: config/phenotype_combo.tsv
+  phenotype_samples_fp: config/phenotype_samples.tsv
+  phenotype_metadata_samples_df_fp: config/phenotype_metadata_samples.tsv
+  sample_fraction: 1
+
+sbs:
+  channel_names: [DAPI, G, T, A, C]
+  dapi_cycle: 1
+  dapi_cycle_index: 0
+  cyto_cycle: 13                       # last cycle             [12 cycles: 12]
+  cyto_cycle_index: 12                 #                        [12 cycles: 11]
+  dapi_index: 0
+  cyto_index: 4
+  # Cycle alignment
+  alignment_method: null
+  upsample_factor: 2
+  window: 2
+  skip_cycles_indices: null            # use all cycles
+  manual_background_cycle_index: null
+  manual_channel_mapping: null
+  extra_channel_indices: [0]           # keep DAPI in the aligned stack
+  # Spot detection
+  max_filter_width: 3
+  spot_detection_method: standard
+  threshold_peaks: 600                 # chosen from a test run on 3 fields of view (400 / 600 / 800)
+  peak_width: 5
+  # Base calling
+  call_reads_method: median
+  bases: [G, T, A, C]
+  barcode_type: simple
+  q_min: 0
+  # Barcode library (barcode_library.tsv: prefix = first 13 nt, prefix_12 = first 12 nt)
+  df_barcode_library_fp: config/barcode_library.tsv
+  barcode_col: Barcode Sequence Reverse Complement
+  prefix_col: prefix                   # barcode length read   [12 cycles: prefix_12]
+  sort_calls: count
+  n_barcodes: 2                        # keep the top 2 barcodes per cell
+  error_correct: false
+  # Nucleus segmentation (Cellpose; 10x, ~1.21 um/px; nuclei only)
+  segmentation_method: cellpose
+  cellpose_model: cyto3
+  segment_cells: false
+  nuclei_diameter: 20
+  nuclei_flow_threshold: 0.4
+  nuclei_cellprob_threshold: 0.0
+  gpu: false
+  mode: null
+
+phenotype:
+  channel_names: [PacBlue, AF555, AF647, mNeonGreen, AF750]
+  # PacBlue = DAPI, AF555 = TOMM20, AF647 = fibrillarin, mNeonGreen = HaloTag ligand, AF750 = phalloidin
+  align: false                         # no channel-to-channel shift was seen in a test run
+  # Segmentation (Cellpose; 20x, 0.65 um/px): nuclei on DAPI, cells on phalloidin
+  segmentation_method: cellpose
+  cellpose_model: cyto3
+  segment_cells: true
+  dapi_index: 0
+  cyto_index: 4
+  nuclei_diameter: 31
+  cell_diameter: 46
+  nuclei_flow_threshold: 0.4
+  nuclei_cellprob_threshold: 0.0
+  flow_threshold: 0.4
+  cellprob_threshold: 0.0
+  reconcile: contained_in_cells
+  gpu: false
+  # Features
+  cp_method: cp_emulator
+  foci_channel_index: [2, 3]           # AF647 (fibrillarin), mNeonGreen
+  mode: null
+
+merge:
+  approach: fast
+  merge_combo_fp: config/merge_combo.tsv
+  # Tile size in pixels: phenotype 20x, 0.65 um/px; SBS 10x, ~1.21 um/px
+  phenotype_dimensions: [1600, 1600]
+  sbs_dimensions: [1480, 1480]
+  # Stage positions for the initial alignment come from SBS cycle 1
+  sbs_metadata_cycle: 1
+  sbs_metadata_channel: null
+  ph_metadata_channel: null
+  alignment_flip_x: false
+  alignment_flip_y: false
+  alignment_rotate_90: false
+  initial_sbs_tiles: [0, 100, 200]     # SBS tiles used to start the alignment, spread across the well
+  # Accepted tile-pair transforms: determinant ~ (0.65 / 1.21)^2 = 0.29; range set from a one-well test
+  det_range: [0.27, 0.31]
+  score: 0.1                           # minimum alignment score
+  threshold: 2                         # maximum distance (pixels) between matched cells
+  # Which match to keep when a cell matches more than one cell
+  sbs_dedup_prior:
+    mapped_single_gene: false
+    fov_distance_1: true
+  pheno_dedup_prior:
+    fov_distance_0: true
+
+aggregate:
+  aggregate_combo_fp: config/aggregate_combo.tsv
+  metadata_cols_fp: config/cell_data_metadata_cols.tsv
+  filter_queries:
+    - "mapped_single_gene == True"     # cells assigned to one ORF only
+  perturbation_name_col: gene_symbol_0
+  perturbation_id_col: cell_barcode_0
+  collapse_cols: [cell_barcode_0, gene_symbol_0]
+  agg_method: median                   # per-ORF median of each feature
+  batch_cols: [plate, well]
+  # Brieflow centers and scales on control cells; the TF ORF library has none, so features are
+  # not rescaled. control_key is required by Brieflow and matches no cells.
+  control_key: mCherry
+  skip_perturbation_score: true
+  num_align_batches: 1                 # the align rule fails when run in more than one batch
+  variance_or_ncomp: 0.99
+  feature_normalization: mad
+  contamination: 0.01
+  drop_cols_threshold: 0.2
+  drop_rows_threshold: 0.01
+  impute: true
+  ps_auc_threshold: 0.6
+  perturbation_score_threshold: 0.5
+  ps_probability_threshold: null
+  ps_percentile_threshold: null
+  num_sims: 100
+  exclusion_string: null
+  bootstrap_combinations: []

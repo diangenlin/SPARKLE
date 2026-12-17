@@ -1,0 +1,2572 @@
+{
+ "_source": "UniProt REST API https://rest.uniprot.org/uniprotkb/{acc}.json",
+ "_retrieved": "2026-12-12",
+ "_fields_kept": "features[].type, features[].description, features[].location.start.value, features[].location.end.value",
+ "entries": {
+  "Q9NZC4": {
+   "primaryAccession": "Q9NZC4",
+   "entryVersion": 194,
+   "features": [
+    {
+     "type": "Chain",
+     "description": "ETS homologous factor",
+     "location": {
+      "start": {
+       "value": 1
+      },
+      "end": {
+       "value": 300
+      }
+     }
+    },
+    {
+     "type": "Domain",
+     "description": "PNT",
+     "location": {
+      "start": {
+       "value": 29
+      },
+      "end": {
+       "value": 115
+      }
+     }
+    },
+    {
+     "type": "DNA binding",
+     "description": "ETS",
+     "location": {
+      "start": {
+       "value": 207
+      },
+      "end": {
+       "value": 289
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Disordered",
+     "location": {
+      "start": {
+       "value": 183
+      },
+      "end": {
+       "value": 202
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Basic and acidic residues",
+     "location": {
+      "start": {
+       "value": 185
+      },
+      "end": {
+       "value": 195
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 3",
+     "location": {
+      "start": {
+       "value": 1
+      },
+      "end": {
+       "value": 1
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 2",
+     "location": {
+      "start": {
+       "value": 159
+      },
+      "end": {
+       "value": 181
+      }
+     }
+    },
+    {
+     "type": "Natural variant",
+     "description": "in dbSNP:rs9804460",
+     "location": {
+      "start": {
+       "value": 96
+      },
+      "end": {
+       "value": 96
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 2; AAD30990/AAD30991",
+     "location": {
+      "start": {
+       "value": 40
+      },
+      "end": {
+       "value": 40
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 2; AAD30991",
+     "location": {
+      "start": {
+       "value": 163
+      },
+      "end": {
+       "value": 163
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 2; AAD30991",
+     "location": {
+      "start": {
+       "value": 169
+      },
+      "end": {
+       "value": 169
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 1; AAF06998",
+     "location": {
+      "start": {
+       "value": 196
+      },
+      "end": {
+       "value": 196
+      }
+     }
+    }
+   ]
+  },
+  "Q01844": {
+   "primaryAccession": "Q01844",
+   "entryVersion": 256,
+   "features": [
+    {
+     "type": "Chain",
+     "description": "RNA-binding protein EWS",
+     "location": {
+      "start": {
+       "value": 1
+      },
+      "end": {
+       "value": 656
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "1",
+     "location": {
+      "start": {
+       "value": 8
+      },
+      "end": {
+       "value": 16
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "2",
+     "location": {
+      "start": {
+       "value": 17
+      },
+      "end": {
+       "value": 27
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "3",
+     "location": {
+      "start": {
+       "value": 28
+      },
+      "end": {
+       "value": 34
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "4",
+     "location": {
+      "start": {
+       "value": 35
+      },
+      "end": {
+       "value": 42
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "5",
+     "location": {
+      "start": {
+       "value": 43
+      },
+      "end": {
+       "value": 50
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "6",
+     "location": {
+      "start": {
+       "value": 51
+      },
+      "end": {
+       "value": 59
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "7",
+     "location": {
+      "start": {
+       "value": 60
+      },
+      "end": {
+       "value": 68
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "8",
+     "location": {
+      "start": {
+       "value": 69
+      },
+      "end": {
+       "value": 75
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "9",
+     "location": {
+      "start": {
+       "value": 76
+      },
+      "end": {
+       "value": 84
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "10",
+     "location": {
+      "start": {
+       "value": 85
+      },
+      "end": {
+       "value": 91
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "11",
+     "location": {
+      "start": {
+       "value": 92
+      },
+      "end": {
+       "value": 110
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "12",
+     "location": {
+      "start": {
+       "value": 111
+      },
+      "end": {
+       "value": 116
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "13",
+     "location": {
+      "start": {
+       "value": 117
+      },
+      "end": {
+       "value": 125
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "14",
+     "location": {
+      "start": {
+       "value": 126
+      },
+      "end": {
+       "value": 156
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "15",
+     "location": {
+      "start": {
+       "value": 157
+      },
+      "end": {
+       "value": 163
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "16",
+     "location": {
+      "start": {
+       "value": 164
+      },
+      "end": {
+       "value": 170
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "17",
+     "location": {
+      "start": {
+       "value": 171
+      },
+      "end": {
+       "value": 177
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "18",
+     "location": {
+      "start": {
+       "value": 178
+      },
+      "end": {
+       "value": 188
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "19",
+     "location": {
+      "start": {
+       "value": 189
+      },
+      "end": {
+       "value": 193
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "20",
+     "location": {
+      "start": {
+       "value": 194
+      },
+      "end": {
+       "value": 201
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "21",
+     "location": {
+      "start": {
+       "value": 202
+      },
+      "end": {
+       "value": 206
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "22",
+     "location": {
+      "start": {
+       "value": 207
+      },
+      "end": {
+       "value": 212
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "23",
+     "location": {
+      "start": {
+       "value": 213
+      },
+      "end": {
+       "value": 218
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "24",
+     "location": {
+      "start": {
+       "value": 219
+      },
+      "end": {
+       "value": 224
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "25",
+     "location": {
+      "start": {
+       "value": 225
+      },
+      "end": {
+       "value": 230
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "26",
+     "location": {
+      "start": {
+       "value": 231
+      },
+      "end": {
+       "value": 238
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "27",
+     "location": {
+      "start": {
+       "value": 239
+      },
+      "end": {
+       "value": 245
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "28",
+     "location": {
+      "start": {
+       "value": 246
+      },
+      "end": {
+       "value": 252
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "29",
+     "location": {
+      "start": {
+       "value": 253
+      },
+      "end": {
+       "value": 259
+      }
+     }
+    },
+    {
+     "type": "Domain",
+     "description": "IQ",
+     "location": {
+      "start": {
+       "value": 256
+      },
+      "end": {
+       "value": 285
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "30",
+     "location": {
+      "start": {
+       "value": 260
+      },
+      "end": {
+       "value": 276
+      }
+     }
+    },
+    {
+     "type": "Repeat",
+     "description": "31",
+     "location": {
+      "start": {
+       "value": 277
+      },
+      "end": {
+       "value": 285
+      }
+     }
+    },
+    {
+     "type": "Domain",
+     "description": "RRM",
+     "location": {
+      "start": {
+       "value": 361
+      },
+      "end": {
+       "value": 447
+      }
+     }
+    },
+    {
+     "type": "Zinc finger",
+     "description": "RanBP2-type",
+     "location": {
+      "start": {
+       "value": 518
+      },
+      "end": {
+       "value": 549
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "EAD (Gln/Pro/Thr-rich)",
+     "location": {
+      "start": {
+       "value": 1
+      },
+      "end": {
+       "value": 285
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "31 X approximate tandem repeats",
+     "location": {
+      "start": {
+       "value": 8
+      },
+      "end": {
+       "value": 285
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Disordered",
+     "location": {
+      "start": {
+       "value": 123
+      },
+      "end": {
+       "value": 360
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Disordered",
+     "location": {
+      "start": {
+       "value": 448
+      },
+      "end": {
+       "value": 525
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Disordered",
+     "location": {
+      "start": {
+       "value": 547
+      },
+      "end": {
+       "value": 656
+      }
+     }
+    },
+    {
+     "type": "Motif",
+     "description": "Nuclear localization signal",
+     "location": {
+      "start": {
+       "value": 639
+      },
+      "end": {
+       "value": 656
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Low complexity",
+     "location": {
+      "start": {
+       "value": 123
+      },
+      "end": {
+       "value": 137
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Polar residues",
+     "location": {
+      "start": {
+       "value": 143
+      },
+      "end": {
+       "value": 172
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Low complexity",
+     "location": {
+      "start": {
+       "value": 192
+      },
+      "end": {
+       "value": 266
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Gly residues",
+     "location": {
+      "start": {
+       "value": 308
+      },
+      "end": {
+       "value": 335
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Low complexity",
+     "location": {
+      "start": {
+       "value": 336
+      },
+      "end": {
+       "value": 350
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Gly residues",
+     "location": {
+      "start": {
+       "value": 472
+      },
+      "end": {
+       "value": 490
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Pro residues",
+     "location": {
+      "start": {
+       "value": 551
+      },
+      "end": {
+       "value": 560
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Gly residues",
+     "location": {
+      "start": {
+       "value": 566
+      },
+      "end": {
+       "value": 591
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Basic and acidic residues",
+     "location": {
+      "start": {
+       "value": 592
+      },
+      "end": {
+       "value": 606
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Gly residues",
+     "location": {
+      "start": {
+       "value": 607
+      },
+      "end": {
+       "value": 618
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Basic and acidic residues",
+     "location": {
+      "start": {
+       "value": 641
+      },
+      "end": {
+       "value": 656
+      }
+     }
+    },
+    {
+     "type": "Site",
+     "description": "Breakpoint for translocation to form chimeric EWSR1/ATF1 protein",
+     "location": {
+      "start": {
+       "value": 265
+      },
+      "end": {
+       "value": 265
+      }
+     }
+    },
+    {
+     "type": "Site",
+     "description": "Breakpoint for insertion to form EWSR1-FEV fusion protein",
+     "location": {
+      "start": {
+       "value": 348
+      },
+      "end": {
+       "value": 349
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Phosphoserine; by PKC",
+     "location": {
+      "start": {
+       "value": 266
+      },
+      "end": {
+       "value": 266
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 300
+      },
+      "end": {
+       "value": 300
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 302
+      },
+      "end": {
+       "value": 302
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 304
+      },
+      "end": {
+       "value": 304
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 309
+      },
+      "end": {
+       "value": 309
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 314
+      },
+      "end": {
+       "value": 314
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 317
+      },
+      "end": {
+       "value": 317
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 321
+      },
+      "end": {
+       "value": 321
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "N6-acetyllysine",
+     "location": {
+      "start": {
+       "value": 439
+      },
+      "end": {
+       "value": 439
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 455
+      },
+      "end": {
+       "value": 455
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 464
+      },
+      "end": {
+       "value": 464
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine; alternate",
+     "location": {
+      "start": {
+       "value": 471
+      },
+      "end": {
+       "value": 471
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Omega-N-methylarginine; alternate",
+     "location": {
+      "start": {
+       "value": 471
+      },
+      "end": {
+       "value": 471
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Omega-N-methylarginine",
+     "location": {
+      "start": {
+       "value": 486
+      },
+      "end": {
+       "value": 486
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine; by PRMT8",
+     "location": {
+      "start": {
+       "value": 490
+      },
+      "end": {
+       "value": 490
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 494
+      },
+      "end": {
+       "value": 494
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 500
+      },
+      "end": {
+       "value": 500
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 503
+      },
+      "end": {
+       "value": 503
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine; alternate",
+     "location": {
+      "start": {
+       "value": 506
+      },
+      "end": {
+       "value": 506
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Omega-N-methylarginine; alternate",
+     "location": {
+      "start": {
+       "value": 506
+      },
+      "end": {
+       "value": 506
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 563
+      },
+      "end": {
+       "value": 563
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 565
+      },
+      "end": {
+       "value": 565
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine; alternate; by PRMT8",
+     "location": {
+      "start": {
+       "value": 572
+      },
+      "end": {
+       "value": 572
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Omega-N-methylarginine; alternate; by PRMT8",
+     "location": {
+      "start": {
+       "value": 572
+      },
+      "end": {
+       "value": 572
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 575
+      },
+      "end": {
+       "value": 575
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 581
+      },
+      "end": {
+       "value": 581
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 589
+      },
+      "end": {
+       "value": 589
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 592
+      },
+      "end": {
+       "value": 592
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine; alternate; by PRMT8",
+     "location": {
+      "start": {
+       "value": 596
+      },
+      "end": {
+       "value": 596
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Omega-N-methylarginine; alternate; by PRMT8",
+     "location": {
+      "start": {
+       "value": 596
+      },
+      "end": {
+       "value": 596
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 600
+      },
+      "end": {
+       "value": 600
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine; by PRMT8",
+     "location": {
+      "start": {
+       "value": 603
+      },
+      "end": {
+       "value": 603
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine; alternate; by PRMT8",
+     "location": {
+      "start": {
+       "value": 607
+      },
+      "end": {
+       "value": 607
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Omega-N-methylarginine; alternate; by PRMT8",
+     "location": {
+      "start": {
+       "value": 607
+      },
+      "end": {
+       "value": 607
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine; alternate",
+     "location": {
+      "start": {
+       "value": 615
+      },
+      "end": {
+       "value": 615
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Omega-N-methylarginine; alternate",
+     "location": {
+      "start": {
+       "value": 615
+      },
+      "end": {
+       "value": 615
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 633
+      },
+      "end": {
+       "value": 633
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Asymmetric dimethylarginine",
+     "location": {
+      "start": {
+       "value": 636
+      },
+      "end": {
+       "value": 636
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 5",
+     "location": {
+      "start": {
+       "value": 74
+      },
+      "end": {
+       "value": 74
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 6",
+     "location": {
+      "start": {
+       "value": 136
+      },
+      "end": {
+       "value": 191
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform EWS-B",
+     "location": {
+      "start": {
+       "value": 266
+      },
+      "end": {
+       "value": 338
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 4",
+     "location": {
+      "start": {
+       "value": 326
+      },
+      "end": {
+       "value": 354
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 3 and isoform 5",
+     "location": {
+      "start": {
+       "value": 326
+      },
+      "end": {
+       "value": 326
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 4",
+     "location": {
+      "start": {
+       "value": 355
+      },
+      "end": {
+       "value": 656
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Cytoplasmic localization.",
+     "location": {
+      "start": {
+       "value": 648
+      },
+      "end": {
+       "value": 648
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "No effect on nuclear targeting.",
+     "location": {
+      "start": {
+       "value": 648
+      },
+      "end": {
+       "value": 648
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "No effect on nuclear targeting.",
+     "location": {
+      "start": {
+       "value": 651
+      },
+      "end": {
+       "value": 651
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Cytoplasmic localization.",
+     "location": {
+      "start": {
+       "value": 652
+      },
+      "end": {
+       "value": 652
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "No effect on nuclear targeting.",
+     "location": {
+      "start": {
+       "value": 652
+      },
+      "end": {
+       "value": 652
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "No effect on nuclear targeting.",
+     "location": {
+      "start": {
+       "value": 653
+      },
+      "end": {
+       "value": 653
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "No effect on nuclear targeting.",
+     "location": {
+      "start": {
+       "value": 654
+      },
+      "end": {
+       "value": 654
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Cytoplasmic localization.",
+     "location": {
+      "start": {
+       "value": 655
+      },
+      "end": {
+       "value": 655
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Cytoplasmic localization.",
+     "location": {
+      "start": {
+       "value": 656
+      },
+      "end": {
+       "value": 656
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 5; BAB71252",
+     "location": {
+      "start": {
+       "value": 224
+      },
+      "end": {
+       "value": 224
+      }
+     }
+    },
+    {
+     "type": "Beta strand",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 362
+      },
+      "end": {
+       "value": 366
+      }
+     }
+    },
+    {
+     "type": "Helix",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 374
+      },
+      "end": {
+       "value": 381
+      }
+     }
+    },
+    {
+     "type": "Turn",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 382
+      },
+      "end": {
+       "value": 384
+      }
+     }
+    },
+    {
+     "type": "Beta strand",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 391
+      },
+      "end": {
+       "value": 393
+      }
+     }
+    },
+    {
+     "type": "Beta strand",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 396
+      },
+      "end": {
+       "value": 399
+      }
+     }
+    },
+    {
+     "type": "Turn",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 404
+      },
+      "end": {
+       "value": 406
+      }
+     }
+    },
+    {
+     "type": "Beta strand",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 411
+      },
+      "end": {
+       "value": 419
+      }
+     }
+    },
+    {
+     "type": "Helix",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 420
+      },
+      "end": {
+       "value": 430
+      }
+     }
+    },
+    {
+     "type": "Beta strand",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 441
+      },
+      "end": {
+       "value": 443
+      }
+     }
+    }
+   ]
+  },
+  "Q9NS37": {
+   "primaryAccession": "Q9NS37",
+   "entryVersion": 184,
+   "features": [
+    {
+     "type": "Chain",
+     "description": "CREB/ATF bZIP transcription factor",
+     "location": {
+      "start": {
+       "value": 1
+      },
+      "end": {
+       "value": 354
+      }
+     }
+    },
+    {
+     "type": "Domain",
+     "description": "bZIP",
+     "location": {
+      "start": {
+       "value": 204
+      },
+      "end": {
+       "value": 267
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Disordered",
+     "location": {
+      "start": {
+       "value": 1
+      },
+      "end": {
+       "value": 95
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Disordered",
+     "location": {
+      "start": {
+       "value": 113
+      },
+      "end": {
+       "value": 156
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Disordered",
+     "location": {
+      "start": {
+       "value": 171
+      },
+      "end": {
+       "value": 214
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Basic motif",
+     "location": {
+      "start": {
+       "value": 219
+      },
+      "end": {
+       "value": 226
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Leucine-zipper",
+     "location": {
+      "start": {
+       "value": 232
+      },
+      "end": {
+       "value": 267
+      }
+     }
+    },
+    {
+     "type": "Motif",
+     "description": "HCFC1-binding motif (HBM)",
+     "location": {
+      "start": {
+       "value": 303
+      },
+      "end": {
+       "value": 306
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Low complexity",
+     "location": {
+      "start": {
+       "value": 121
+      },
+      "end": {
+       "value": 132
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Gly residues",
+     "location": {
+      "start": {
+       "value": 133
+      },
+      "end": {
+       "value": 143
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Gly residues",
+     "location": {
+      "start": {
+       "value": 190
+      },
+      "end": {
+       "value": 199
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Low complexity",
+     "location": {
+      "start": {
+       "value": 205
+      },
+      "end": {
+       "value": 214
+      }
+     }
+    },
+    {
+     "type": "Modified residue",
+     "description": "Phosphoserine",
+     "location": {
+      "start": {
+       "value": 50
+      },
+      "end": {
+       "value": 50
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Significantly reduced binding to HCFC1.",
+     "location": {
+      "start": {
+       "value": 303
+      },
+      "end": {
+       "value": 303
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Significantly reduced binding to HCFC1.",
+     "location": {
+      "start": {
+       "value": 304
+      },
+      "end": {
+       "value": 304
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Does not interact with HCFC1 and is inefficient at inhibiting CREB3 transcriptional activity. Does not colocalize with CREB3 in promyelocytic leukemia protein nuclear bodies (PML-NB).",
+     "location": {
+      "start": {
+       "value": 306
+      },
+      "end": {
+       "value": 306
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 3; AAH60807",
+     "location": {
+      "start": {
+       "value": 16
+      },
+      "end": {
+       "value": 16
+      }
+     }
+    }
+   ]
+  },
+  "Q13952": {
+   "primaryAccession": "Q13952",
+   "entryVersion": 232,
+   "features": [
+    {
+     "type": "Chain",
+     "description": "Nuclear transcription factor Y subunit gamma",
+     "location": {
+      "start": {
+       "value": 1
+      },
+      "end": {
+       "value": 458
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Disordered",
+     "location": {
+      "start": {
+       "value": 305
+      },
+      "end": {
+       "value": 379
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Low complexity",
+     "location": {
+      "start": {
+       "value": 305
+      },
+      "end": {
+       "value": 315
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Polar residues",
+     "location": {
+      "start": {
+       "value": 339
+      },
+      "end": {
+       "value": 351
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 4",
+     "location": {
+      "start": {
+       "value": 60
+      },
+      "end": {
+       "value": 97
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 6",
+     "location": {
+      "start": {
+       "value": 186
+      },
+      "end": {
+       "value": 219
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 1, isoform 2, isoform 4, isoform 6 and isoform 7",
+     "location": {
+      "start": {
+       "value": 277
+      },
+      "end": {
+       "value": 295
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 7",
+     "location": {
+      "start": {
+       "value": 315
+      },
+      "end": {
+       "value": 315
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 1, isoform 4, isoform 5, isoform 6 and isoform 7",
+     "location": {
+      "start": {
+       "value": 316
+      },
+      "end": {
+       "value": 419
+      }
+     }
+    },
+    {
+     "type": "Natural variant",
+     "description": "in a breast cancer sample; somatic mutation",
+     "location": {
+      "start": {
+       "value": 165
+      },
+      "end": {
+       "value": 165
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 3; CAA99055",
+     "location": {
+      "start": {
+       "value": 52
+      },
+      "end": {
+       "value": 52
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 4; BAA14051",
+     "location": {
+      "start": {
+       "value": 90
+      },
+      "end": {
+       "value": 90
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 1; AAC50816",
+     "location": {
+      "start": {
+       "value": 155
+      },
+      "end": {
+       "value": 155
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 4; BAA14051",
+     "location": {
+      "start": {
+       "value": 158
+      },
+      "end": {
+       "value": 158
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 4; BAA14051",
+     "location": {
+      "start": {
+       "value": 171
+      },
+      "end": {
+       "value": 171
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 1; AAC50816",
+     "location": {
+      "start": {
+       "value": 175
+      },
+      "end": {
+       "value": 175
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 4; BAA14051",
+     "location": {
+      "start": {
+       "value": 179
+      },
+      "end": {
+       "value": 179
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 4; BAA12818/BAA14051",
+     "location": {
+      "start": {
+       "value": 198
+      },
+      "end": {
+       "value": 198
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 4; BAA12818",
+     "location": {
+      "start": {
+       "value": 202
+      },
+      "end": {
+       "value": 202
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 4; BAA14051",
+     "location": {
+      "start": {
+       "value": 216
+      },
+      "end": {
+       "value": 217
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 1; AAC50816",
+     "location": {
+      "start": {
+       "value": 248
+      },
+      "end": {
+       "value": 248
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 1; AAC50816",
+     "location": {
+      "start": {
+       "value": 271
+      },
+      "end": {
+       "value": 271
+      }
+     }
+    },
+    {
+     "type": "Sequence conflict",
+     "description": "in Ref. 4; BAA14051",
+     "location": {
+      "start": {
+       "value": 451
+      },
+      "end": {
+       "value": 451
+      }
+     }
+    },
+    {
+     "type": "Helix",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 40
+      },
+      "end": {
+       "value": 42
+      }
+     }
+    },
+    {
+     "type": "Helix",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 45
+      },
+      "end": {
+       "value": 53
+      }
+     }
+    },
+    {
+     "type": "Beta strand",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 55
+      },
+      "end": {
+       "value": 57
+      }
+     }
+    },
+    {
+     "type": "Beta strand",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 59
+      },
+      "end": {
+       "value": 61
+      }
+     }
+    },
+    {
+     "type": "Helix",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 64
+      },
+      "end": {
+       "value": 90
+      }
+     }
+    },
+    {
+     "type": "Beta strand",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 94
+      },
+      "end": {
+       "value": 96
+      }
+     }
+    },
+    {
+     "type": "Helix",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 98
+      },
+      "end": {
+       "value": 107
+      }
+     }
+    },
+    {
+     "type": "Helix",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 109
+      },
+      "end": {
+       "value": 114
+      }
+     }
+    },
+    {
+     "type": "Turn",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 115
+      },
+      "end": {
+       "value": 117
+      }
+     }
+    }
+   ]
+  },
+  "O14770": {
+   "primaryAccession": "O14770",
+   "entryVersion": 209,
+   "features": [
+    {
+     "type": "Chain",
+     "description": "Homeobox protein Meis2",
+     "location": {
+      "start": {
+       "value": 1
+      },
+      "end": {
+       "value": 477
+      }
+     }
+    },
+    {
+     "type": "Domain",
+     "description": "MEIS N-terminal",
+     "location": {
+      "start": {
+       "value": 110
+      },
+      "end": {
+       "value": 193
+      }
+     }
+    },
+    {
+     "type": "DNA binding",
+     "description": "Homeobox; TALE-type",
+     "location": {
+      "start": {
+       "value": 276
+      },
+      "end": {
+       "value": 338
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Required for interaction with PBX1",
+     "location": {
+      "start": {
+       "value": 71
+      },
+      "end": {
+       "value": 191
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Disordered",
+     "location": {
+      "start": {
+       "value": 193
+      },
+      "end": {
+       "value": 283
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Interaction with DNA",
+     "location": {
+      "start": {
+       "value": 299
+      },
+      "end": {
+       "value": 333
+      }
+     }
+    },
+    {
+     "type": "Region",
+     "description": "Transcriptional activation domain",
+     "location": {
+      "start": {
+       "value": 340
+      },
+      "end": {
+       "value": 477
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Basic and acidic residues",
+     "location": {
+      "start": {
+       "value": 193
+      },
+      "end": {
+       "value": 203
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Polar residues",
+     "location": {
+      "start": {
+       "value": 204
+      },
+      "end": {
+       "value": 217
+      }
+     }
+    },
+    {
+     "type": "Compositional bias",
+     "description": "Polar residues",
+     "location": {
+      "start": {
+       "value": 239
+      },
+      "end": {
+       "value": 251
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 6",
+     "location": {
+      "start": {
+       "value": 1
+      },
+      "end": {
+       "value": 89
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 7 and isoform 8",
+     "location": {
+      "start": {
+       "value": 1
+      },
+      "end": {
+       "value": 13
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 5",
+     "location": {
+      "start": {
+       "value": 301
+      },
+      "end": {
+       "value": 302
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 5",
+     "location": {
+      "start": {
+       "value": 303
+      },
+      "end": {
+       "value": 477
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 3, isoform 4, isoform 6 and isoform 7",
+     "location": {
+      "start": {
+       "value": 346
+      },
+      "end": {
+       "value": 352
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 2, isoform 3, isoform 6, isoform 7 and isoform 8",
+     "location": {
+      "start": {
+       "value": 384
+      },
+      "end": {
+       "value": 401
+      }
+     }
+    },
+    {
+     "type": "Alternative sequence",
+     "description": "in isoform 2, isoform 3, isoform 6, isoform 7 and isoform 8",
+     "location": {
+      "start": {
+       "value": 402
+      },
+      "end": {
+       "value": 477
+      }
+     }
+    },
+    {
+     "type": "Natural variant",
+     "description": "in CPCMR",
+     "location": {
+      "start": {
+       "value": 204
+      },
+      "end": {
+       "value": 477
+      }
+     }
+    },
+    {
+     "type": "Natural variant",
+     "description": "in CPCMR",
+     "location": {
+      "start": {
+       "value": 333
+      },
+      "end": {
+       "value": 333
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Impairs interaction with PBX1; when associated with A-88.",
+     "location": {
+      "start": {
+       "value": 85
+      },
+      "end": {
+       "value": 85
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Impairs interaction with PBX1; when associated with A-85. HELIX 285 297.",
+     "location": {
+      "start": {
+       "value": 88
+      },
+      "end": {
+       "value": 88
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Impairs interaction with PBX1.",
+     "location": {
+      "start": {
+       "value": 94
+      },
+      "end": {
+       "value": 97
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Impairs interaction with PBX1; when associated with A-154.",
+     "location": {
+      "start": {
+       "value": 151
+      },
+      "end": {
+       "value": 151
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Impairs interaction with PBX1; when associated with A-151.",
+     "location": {
+      "start": {
+       "value": 154
+      },
+      "end": {
+       "value": 154
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Impairs interaction with PBX1; when associated with A-161.",
+     "location": {
+      "start": {
+       "value": 158
+      },
+      "end": {
+       "value": 159
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Impairs interaction with PBX1; when associated with 158-A-A-159.",
+     "location": {
+      "start": {
+       "value": 161
+      },
+      "end": {
+       "value": 161
+      }
+     }
+    },
+    {
+     "type": "Mutagenesis",
+     "description": "Impairs DNA binding and PBX1-dependent transcriptional activation. No effect on interaction with PBX1.",
+     "location": {
+      "start": {
+       "value": 332
+      },
+      "end": {
+       "value": 332
+      }
+     }
+    },
+    {
+     "type": "Helix",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 287
+      },
+      "end": {
+       "value": 296
+      }
+     }
+    },
+    {
+     "type": "Turn",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 298
+      },
+      "end": {
+       "value": 300
+      }
+     }
+    },
+    {
+     "type": "Helix",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 306
+      },
+      "end": {
+       "value": 316
+      }
+     }
+    },
+    {
+     "type": "Helix",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 320
+      },
+      "end": {
+       "value": 330
+      }
+     }
+    },
+    {
+     "type": "Helix",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 331
+      },
+      "end": {
+       "value": 335
+      }
+     }
+    },
+    {
+     "type": "Helix",
+     "description": "",
+     "location": {
+      "start": {
+       "value": 336
+      },
+      "end": {
+       "value": 339
+      }
+     }
+    }
+   ]
+  }
+ },
+ "_uniprot_release": [
+  "2026_04"
+ ]
+}

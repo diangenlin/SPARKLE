@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "High-throughput spatiotemporal measurements of protein dynamics at isoform resolution"
+type: software
+license: MIT
+repository-code: "https://github.com/diangenlin/SPARKLE"
+authors:
+  - family-names: Lin
+    given-names: Diangen
+  - family-names: Hohenthanner
+    given-names: Helen
+  - family-names: Chen
+    given-names: Jiabei
+  - family-names: Chen
+    given-names: Xi Dawn
+  - family-names: Chen
+    given-names: Fei
+# TODO after acceptance: add a preferred-citation block for the paper,
+# and the Zenodo DOI under "identifiers".
